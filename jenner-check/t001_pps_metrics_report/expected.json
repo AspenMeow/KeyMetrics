@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-17T15:50:00Z",
+  "_captured_run_id": "r_c0db3a9517de40bd8614328bb69affc8",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC UNIVARIATE",
+    "NOTE: Output dataset qt has 1 observations and 10 variables.",
+    "NOTE: PROC REPORT data=ds",
+    "NOTE: PROC REPORT output 7 observations with 11 variables.",
+    "NOTE: Wrote (console) (7 rows, 11 columns)."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
