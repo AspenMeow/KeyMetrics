@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_pps_metrics_report",
+  "source_file": "WriteReptUndergrd.sas",
+  "source_blob_sha": "554a991a70de8fe37c8b6d06b08dd8d8505dcb16",
+  "source_commit": "0c81d714e5c975d02d603a34cb81e3a0c65ac8e6",
+  "notes": "The %ppsmetric PROC REPORT block (PPS Metrics by Lead Organization Structure) plus the PROC UNIVARIATE pctlpre=/pctlpts= percentile-threshold pattern from old code/WriteRept.sas, reproduced with the same PROC TEMPLATE custom style, compute/call define conditional coloring, and colorblock macro. The original reads Devdm/BIMSUTST tables over ODBC/Oracle; here the same-shaped pps dataset (MANAGE_LEVEL_3, Dept, Undergraduates, Masters, Doctoral, Grad_Prof, V1-V5) is supplied as inline sample data for one college with six departments. The BREAK statement's CONTENTS= option and the PROC REPORT statement's CONTENTS= option (both present in the source at line ~102/715) were dropped after hitting a Jenner parser bug (filed separately) that rejects documented SAS 9.4 CONTENTS= syntax; report semantics are otherwise unchanged."
+}

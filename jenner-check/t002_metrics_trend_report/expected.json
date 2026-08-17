@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-17T15:55:00Z",
+  "_captured_run_id": "r_8fa2729bf1c14c5da8a4b0b1f958d7f2",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA aads",
+    "NOTE: PROC REPORT data=aads",
+    "NOTE: PROC REPORT output 2 observations with 7 variables.",
+    "NOTE: Wrote (console) (2 rows, 7 columns)."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

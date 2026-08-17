@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_metrics_trend_report",
+  "source_file": "MetricsByCollTrend.sas",
+  "source_blob_sha": "6be69152678f16475517fbcf3f4ca8394482393e",
+  "source_commit": "0c81d714e5c975d02d603a34cb81e3a0c65ac8e6",
+  "notes": "The AA Metrics -SRI PROC REPORT block from the %ppsmetricdp macro (~line 1329): a college/department/taxonomy-by-year crosstab (column ... PCT_SCHLR_RSCH_INDEX1,year) with computed Five Year / One Year percent-change columns and compute/call define conditional coloring, reproduced unmodified. The original reads AAprog (itself sourced from BIMSUTST.* over ODBC) filtered to one MAU/college; here the same-shaped aads dataset (dummy, Dept, TAXONOMY, year, PCT_SCHLR_RSCH_INDEX1) is supplied as inline sample data for two departments across three years (2018-2020). The PROC REPORT statement's CONTENTS= option and the BREAK statement's CONTENTS= option (both present in the source at this block) were dropped after hitting the same Jenner parser bug found while building t001 (filed separately); report semantics are otherwise unchanged."
+}

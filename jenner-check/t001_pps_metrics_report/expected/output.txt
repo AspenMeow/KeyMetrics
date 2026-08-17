@@ -1,0 +1,17 @@
+                                       PPS Metrics by Lead Organization Structure
+                                                            
+                                        08-College of Agriculture and Natural Re
+
+                                                                                                                                        General Fund Budget                                      Tuition Revenue                                          Total Grant PI Based
+Dept Name                                 Undergrads Fall 2020  Masters Fall 2020  Doctoral Fall 2020  Professional Students Fall 2020         FY Admin SCH  Admin Based SCH per Rank Fac FY  Instructional Cost  Total Grants - 3 Year Average-PI-Real$             TS AF-FTE
+08-Dept of Agricultural Economics                          412                 58                  21                                0             $185,000                              210                  62                                $410,000               $95,000
+08-Dept of Animal Science                                  530                 44                  33                                0             $221,000                              198                  58                                $520,000              $102,000
+08-Dept of Crop and Soil Sciences                          298                 39                  27                                0             $164,000                              175                  71                                $380,000               $88,000
+08-Dept of Entomology                                      145                 22                  18                                0             $132,000                              160                  55                                $290,000               $76,000
+08-Dept of Food Science and Human Nutrit                   376                 51                  24                                0             $198,000                              205                  66                                $455,000               $99,000
+08-Dept of Forestry                                        187                 19                  14                                0             $121,000                              150                  49                                $240,000               $61,000
+08-All                                                   1,948                233                 137                                0           $1,021,000                            1,098                  60                              $2,295,000              $521,000
+
+        Note: master student counts include non-degree seeking lifelong graduates and MSU Law lifelong students.
+        Departments included are those led by instructional colleges and have data in at least one PPS metrics.
+                                            Page !{thispage} of !{lastpage}
